@@ -16,10 +16,10 @@ As of now the web application still needs to have the data analytic platform (DA
 
 This DAP is for storing information for the user to access upon their login. Currently, the information that needs to be stored is:
 * The users’ mastered words
-**  A word bank should be used to pull these completed words
-**  The word bank should show all the words the user completed
+ * * A word bank should be used to pull these completed words
+ * * The word bank should show all the words the user completed
 * The amount of time they’ve spent on the web app
-**  This has not been implemented whatsoever
-**  Should be able to see the users time spent on the app overall and each session
+ * *  This has not been implemented whatsoever
+ * *  Should be able to see the users time spent on the app overall and each session
 
 For the mastered words, an idea for completing this would be to access all the words that have their completed component set to TRUE. This can be found in the wordState.ts file, can be found by following src -> redux -> state -> wordState. An idea for creating the word bank is by iterating through word state like a list and checking each word for whether their completed value is true. If so, then they will be placed in the bank and shown to the user when they navigate to this page.
