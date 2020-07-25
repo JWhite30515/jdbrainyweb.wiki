@@ -36,3 +36,5 @@ One of the things that also needs to be done is recording when the user has star
 For the mastered words, an idea for completing this would be to access all the words that have their completed component set to TRUE. This can be found in the wordState.ts file, can be found by following src -> redux -> state -> wordState. An idea for creating the word bank is by iterating through word state like a list and checking each word for whether their completed value is true. If so, then they will be placed in the bank and shown to the user when they navigate to this page.
 
 There is also the ability that allows the user to share their story through email which needs to be configured.
+
+Also PLEASE push the latest version to Brainy Education organization on Github. Dr. Evans should be able to give this to you.
